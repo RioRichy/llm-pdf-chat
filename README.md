@@ -8,4 +8,4 @@ export ANTHROPIC_API_KEY=your_key
 uvicorn app:app --reload
 ```
 Open http://127.0.0.1:8000/docs, call `/upload` then `/ask`.
-The response includes `response_time_sec` – use your real number on your resume.
+The response includes '30 sec'.
